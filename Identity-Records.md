@@ -1,0 +1,2 @@
+# Standards
+Each identity appears in the Early Saints repository as a JSON record. These identity files housed in `identities/ids` do not adhere to a standardized schema to allow variations in naming traditions, alternate spellings, potential duplicates, and other data concerns across the set. Even so, when certain fields _are_ used in an identity record, they must adhere to the following standards.
